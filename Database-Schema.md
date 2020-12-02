@@ -6,6 +6,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
+
 **Coins Table**
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -14,7 +15,8 @@
 | price       | integer   | not null                  |
 | market_cap  | integer   | not null                  |
 
-**Orders Table**
+
+**Orders Table(joins)**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary_key          |
@@ -25,42 +27,3 @@
 
 
 
-> `{`
-> 	`entities: {`
->     `users: {`
->       `1: {`
->         `id: 3,`
->         `name: 'Andy'`
->       `}`
->     `},`
->     `coins: {`
->       `1: {`
->         `id: 1,`
->         `name: "Bitcoin",`
->         `price: 20000,`
->         `market_cap: 600000000000`
->       `},`
->     `},`
->     `orders: {`
->       `1: {`
->         `id: 1,`
->         `amount: 3.5,`
->         `sales_price: 16000`
->         `user_id: 3,`
->         `coin_id: 4`
->       `}`
->     `}`
-> 	`},`
-> 	`session: {`
-> 		`currentUser: 1`
-> 	`},`
-> 	`ui: {`
-> 		`modalOpen: true`
-> 	`},`
-> 	`errors: {`
-> 		`userErrors: [],`
-> 		`sessionErrors: [],`
-> 		`postErrors: []`
-> 	`}`
-> `}`
-***
