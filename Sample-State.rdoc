@@ -33,4 +33,4 @@
 		userErrors: [],
 		sessionErrors: [],
 		postErrors: []
-	}
+}
