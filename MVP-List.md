@@ -10,15 +10,17 @@ Cryptbase is the easiest place to buy, sell, and manage your cryptocurrency port
 
 4. Homepage with Menu options, signup information, and data on the price of the biggest coins. 
 
-5. Market Research page with the biggest gainers, biggest losers, and ability to search and see data on whichever coin you would like. 
+5. Coins index page with the biggest gainers, biggest losers, and ability to search and show data on whichever coin you would like. 
 
 6. User dashboard with a summary of holdings and past portfolio performance.
 -Able to deposit or withdraw money into account
+-List of past transactions
 
-7. Buy/Sell page where you can can purchase coins with the cash in your account, or with other coins.
+7. Buy/Sell page where you can can purchase coins with the cash in your account.
 -Prices are constantly updated.
+-(Bonus) able to buy with other coins
 
-8. A page to earn reward and invite friends to use Cryptbase.
+8. A page to earn rewards and invite friends to use Cryptbase.
 
 
 
