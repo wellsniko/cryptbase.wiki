@@ -6,7 +6,7 @@
 ### **`users`**
 * `POST /api/users` (sign up)
 * `GET /api/users/:id` (show the user information, only if the current_user is the user)
-**### `session`**
+### **`session`**
 * `POST /api/session` (log in)
 * `DELETE /api/session` (logout)
 ### **`coins`**
