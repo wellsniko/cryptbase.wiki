@@ -4,6 +4,7 @@
       1: {
         id: 3,
         name: 'Andy'
+        cash_balance: 2032
       }
     },
     coins: {
