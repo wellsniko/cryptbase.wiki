@@ -9,20 +9,20 @@
 **The following routes will be defined in App:**
 
 * `/`
-*   `Splash`
+  * `Splash`
 * `/login`
-*   `SessionForm`
+  * `SessionForm`
 * `/signup`
-*   `SessionForm`
+  * `SessionForm`
 * `/dashboard`
-*   `ProfileComponent`
-*     `Portfolio`
-*     `Watchlist`
-*     `UserWallets`
-*     `UserOrders`
+  * `ProfileComponent`
+    * `Portfolio`
+    * `Watchlist`
+    * `UserWallets`
+    * `UserOrders`
 * `/markets`
-*   `CoinIndex`
-*     `CoinIndexItem`
+  * `CoinIndex`
+    * `CoinIndexItem`
 * `/markets/:coinName`
-*   `CoinShow`
-*     `OrderForm`
+  * `CoinShow`
+    * `OrderForm`
