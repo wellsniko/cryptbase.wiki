@@ -14,5 +14,5 @@
 * `GET /api/coins/:id` (show coin info)
 ### **`orders`**
 * `POST /api/orders` (make a new order, which will update user's cash_balance and user's wallets )
-
+* `GET /api/orders/:user_id` (show a list of the user's past orders)
 
