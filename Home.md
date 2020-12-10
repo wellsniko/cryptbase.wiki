@@ -1,6 +1,9 @@
 Welcome to the Cryptbase wiki! Cryptbase is a web application inspired by Coinbase, the easiest place to buy, sell, and manage your cryptocurrency portfolio.
 
-Check out my **design documents** below:
+## Click **[here](https://cryptbase.herokuapp.com/#/)** to see my live lite.
+
+
+### And check out my **design documents** below:
 
 * **[MVP List](https://github.com/wellsniko/cryptbase/wiki/MVP-List)**
 
