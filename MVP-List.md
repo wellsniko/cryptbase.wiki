@@ -22,11 +22,12 @@ Cryptbase is a web application inspired by Coinbase, the easiest place to buy, s
 
 ### **6. Coin Show Page (2 days)**
 * Price/value is constantly updated
-* Able to buy/sell the coin from this page with the cash in your account
-* -(Bonus) able to buy with you wallets of other coins
+* Historical Graphs included
 
-### **7. Header/Footer (1 day)**
-* Information on rewards and invite friends to use Cryptbase
+
+### **7. Buy/Sell Box (1 day)**
+* Able to buy/sell the coin from this box with the cash in your account
+* -(Bonus) able to buy with you wallets of other coins
 
 
 
